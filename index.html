@@ -1,0 +1,710 @@
+```html
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tejocote: Tesoro Botánico y Gastronómico de la Pulpa</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        tejocote: {
+                            50: '#fffbeb',
+                            100: '#fef3c7',
+                            200: '#fde047',
+                            500: '#eab308',
+                            600: '#d97706',
+                            700: '#b45309',
+                            800: '#92400e',
+                            900: '#78350f',
+                        },
+                        botanical: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            700: '#15803d',
+                            800: '#166534',
+                            900: '#14532d',
+                        },
+                        terracota: {
+                            500: '#c2410c',
+                            600: '#9a3412',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        serif: ['Georgia', 'Cambria', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- FontAwesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-amber-50/40 text-stone-800 font-sans antialiased selection:bg-tejocote-500 selection:text-white">
+
+    <!-- Header Navigation -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-amber-200/60 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 rounded-full bg-gradient-to-br from-tejocote-500 to-terracota-500 flex items-center justify-center text-white font-bold text-xl shadow-md">
+                        <i class="fa-solid fa-apple-whole"></i>
+                    </div>
+                    <div>
+                        <span class="font-serif font-bold text-lg sm:text-xl text-stone-900 leading-none block">El Tejocote</span>
+                        <span class="text-xs text-tejocote-700 italic">Crataegus mexicana</span>
+                    </div>
+                </div>
+                
+                <nav class="hidden md:flex space-x-6 font-medium text-sm text-stone-600">
+                    <a href="#propiedades" class="hover:text-tejocote-700 transition-colors">Propiedades</a>
+                    <a href="#obtencion" class="hover:text-tejocote-700 transition-colors">Obtención</a>
+                    <a href="#medicina" class="hover:text-tejocote-700 transition-colors">Remedios Medicinales</a>
+                    <a href="#recetario" class="hover:text-tejocote-700 transition-colors">Recetario</a>
+                </nav>
+
+                <div class="flex items-center space-x-2">
+                    <a href="#recetario" class="bg-tejocote-600 hover:bg-tejocote-700 text-white text-xs sm:text-sm font-semibold px-4 py-2 rounded-full shadow-sm hover:shadow transition-all flex items-center gap-1.5">
+                        <i class="fa-solid fa-utensils"></i>
+                        <span>Ir a Recetas</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden bg-gradient-to-b from-amber-100/70 via-amber-50/50 to-amber-50/40 pt-12 pb-20 border-b border-amber-100">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-tejocote-100 border border-tejocote-300 text-tejocote-800 text-xs font-semibold uppercase tracking-wider">
+                        <i class="fa-solid fa-leaf text-botanical-700"></i>
+                        <span>Fruto Neotropical & Tradición</span>
+                    </div>
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-extrabold text-stone-900 tracking-tight leading-tight">
+                        La Riqueza de la <span class="text-transparent bg-clip-text bg-gradient-to-r from-tejocote-600 via-terracota-500 to-tejocote-700">Pulpa de Tejocote</span>
+                    </h1>
+                    <p class="text-stone-600 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Conoce las potentes propiedades nutricionales, beneficios cardiorespiratorios y aplicaciones medicinales y gastronómicas centradas exclusivamente en la noble <strong>pulpa del tejocote</strong>.
+                    </p>
+                    <div class="pt-2 flex flex-wrap gap-4 justify-center lg:justify-start">
+                        <a href="#recetario" class="px-6 py-3 rounded-xl bg-tejocote-700 hover:bg-tejocote-800 text-white font-medium shadow-md hover:shadow-lg transition-all flex items-center gap-2">
+                            <i class="fa-solid fa-calculator"></i>
+                            <span>Calculadora de Recetas</span>
+                        </a>
+                        <a href="#medicina" class="px-6 py-3 rounded-xl bg-white hover:bg-stone-50 text-stone-700 border border-stone-200 font-medium shadow-sm transition-all flex items-center gap-2">
+                            <i class="fa-solid fa-kit-medical text-terracota-500"></i>
+                            <span>Uso Medicinal</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5 relative">
+                    <div class="relative mx-auto w-full max-w-md bg-gradient-to-tr from-tejocote-500 to-amber-300 rounded-3xl p-1 shadow-2xl rotate-1 hover:rotate-0 transition-transform duration-500">
+                        <div class="bg-white rounded-[22px] p-6 space-y-4">
+                            <div class="flex items-center justify-between pb-3 border-b border-stone-100">
+                                <span class="text-xs font-bold uppercase tracking-wider text-stone-400">Ficha Técnica</span>
+                                <span class="px-2 py-0.5 rounded text-xs font-bold bg-botanical-100 text-botanical-800">C. mexicana</span>
+                            </div>
+                            <div class="space-y-3 text-sm">
+                                <div class="flex justify-between items-center">
+                                    <span class="text-stone-500">Riqueza Péctica</span>
+                                    <span class="font-bold text-stone-800">Muy Alta (hasta 2.5%)</span>
+                                </div>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-stone-500">Vitamina C</span>
+                                    <span class="font-bold text-stone-800">45-60 mg / 100g</span>
+                                </div>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-stone-500">Compuestos Clave</span>
+                                    <span class="font-bold text-stone-800">Flavonoides & Quercetina</span>
+                                </div>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-stone-500">Sabor de Pulpa</span>
+                                    <span class="font-bold text-stone-800">Agridulce, carnoso, aromático</span>
+                                </div>
+                            </div>
+                            <div class="pt-2 bg-amber-50/80 rounded-xl p-3 border border-amber-200/60 text-xs text-amber-900 flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-info text-tejocote-600 mt-0.5 text-sm"></i>
+                                <p><strong>Nota importante:</strong> En todas las formulaciones de esta guía se emplea estrictamente la <em>pulpa pura libre de hueso/semillas</em>.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content Container -->
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
+
+        <!-- Tab Navigation for Sections -->
+        <div class="flex justify-center border-b border-amber-200 overflow-x-auto pb-1 gap-2 sm:gap-4 text-sm font-semibold">
+            <button onclick="switchTab('propiedades')" id="tab-propiedades" class="tab-btn px-4 py-2.5 border-b-2 border-tejocote-600 text-tejocote-800 flex items-center gap-2 whitespace-nowrap">
+                <i class="fa-solid fa-flask"></i> Propiedades de la Pulpa
+            </button>
+            <button onclick="switchTab('obtencion')" id="tab-obtencion" class="tab-btn px-4 py-2.5 border-b-2 border-transparent text-stone-500 hover:text-stone-800 flex items-center gap-2 whitespace-nowrap">
+                <i class="fa-solid fa-hand-holding-droplet"></i> Extracción de Pulpa
+            </button>
+            <button onclick="switchTab('medicina')" id="tab-medicina" class="tab-btn px-4 py-2.5 border-b-2 border-transparent text-stone-500 hover:text-stone-800 flex items-center gap-2 whitespace-nowrap">
+                <i class="fa-solid fa-mortar-pestle"></i> Uso Medicinal
+            </button>
+            <button onclick="switchTab('recetario')" id="tab-recetario" class="tab-btn px-4 py-2.5 border-b-2 border-transparent text-stone-500 hover:text-stone-800 flex items-center gap-2 whitespace-nowrap">
+                <i class="fa-solid fa-book-open"></i> Recetario & Calculadora
+            </button>
+        </div>
+
+        <!-- Section 1: Propiedades de la Pulpa -->
+        <section id="sec-propiedades" class="content-section space-y-8">
+            <div class="text-center max-w-3xl mx-auto space-y-3">
+                <h2 class="font-serif text-3xl font-bold text-stone-900">Características y Propiedades de la Pulpa</h2>
+                <p class="text-stone-600">
+                    El tejocote (*Crataegus mexicana*) es un fruto fibroso y carnoso. Su pulpa destaca en la botánica médica y la cocina tradicional por su perfil químico único.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Card 1 -->
+                <div class="bg-white p-6 rounded-2xl border border-stone-200 shadow-sm hover:shadow-md transition-shadow space-y-3">
+                    <div class="w-12 h-12 rounded-xl bg-amber-100 text-tejocote-700 flex items-center justify-center text-xl font-bold">
+                        <i class="fa-solid fa-cubes-stacked"></i>
+                    </div>
+                    <h3 class="font-serif font-bold text-xl text-stone-900">Pectina Natural</h3>
+                    <p class="text-stone-600 text-sm leading-relaxed">
+                        La pulpa del tejocote es una de las fuentes vegetales más ricas en pectina. Esta fibra soluble actúa como un excelente gelificante natural y ayuda a regular los niveles de glucosa y colesterol LDL en la sangre.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white p-6 rounded-2xl border border-stone-200 shadow-sm hover:shadow-md transition-shadow space-y-3">
+                    <div class="w-12 h-12 rounded-xl bg-red-100 text-terracota-600 flex items-center justify-center text-xl font-bold">
+                        <i class="fa-solid fa-heart-pulse"></i>
+                    </div>
+                    <h3 class="font-serif font-bold text-xl text-stone-900">Flavonoides & Corazón</h3>
+                    <p class="text-stone-600 text-sm leading-relaxed">
+                        Contiene polifenoles, catequinas y quercetina. Estos flavonoides ejercen un efecto cardiotónico suave, favoreciendo la vasodilatación y la salud de las arterias coronarias.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white p-6 rounded-2xl border border-stone-200 shadow-sm hover:shadow-md transition-shadow space-y-3">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-100 text-botanical-700 flex items-center justify-center text-xl font-bold">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3 class="font-serif font-bold text-xl text-stone-900">Vitamina C & Minerales</h3>
+                    <p class="text-stone-600 text-sm leading-relaxed">
+                        Aporta altas dosis de Ácido Ascórbico (Vitamina C), junto con Calcio, Hierro y B-carotenos, fortaleciendo la respuesta inmunológica ante enfermedades respiratorias estacionales.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Tabla Nutricional Breve -->
+            <div class="bg-white rounded-2xl border border-stone-200 p-6 shadow-sm overflow-hidden">
+                <h4 class="font-serif font-bold text-lg text-stone-900 mb-4">Aporte Estimado por 100g de Pulpa Fresca Cocida</h4>
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
+                    <div class="p-3 bg-amber-50/60 rounded-xl border border-amber-100">
+                        <span class="block text-2xl font-bold text-tejocote-800">65 kcal</span>
+                        <span class="text-xs text-stone-500 uppercase tracking-wider font-semibold">Calorías</span>
+                    </div>
+                    <div class="p-3 bg-amber-50/60 rounded-xl border border-amber-100">
+                        <span class="block text-2xl font-bold text-tejocote-800">3.8 g</span>
+                        <span class="text-xs text-stone-500 uppercase tracking-wider font-semibold">Fibra / Pectina</span>
+                    </div>
+                    <div class="p-3 bg-amber-50/60 rounded-xl border border-amber-100">
+                        <span class="block text-2xl font-bold text-tejocote-800">50 mg</span>
+                        <span class="text-xs text-stone-500 uppercase tracking-wider font-semibold">Vitamina C</span>
+                    </div>
+                    <div class="p-3 bg-amber-50/60 rounded-xl border border-amber-100">
+                        <span class="block text-2xl font-bold text-tejocote-800">22 mg</span>
+                        <span class="text-xs text-stone-500 uppercase tracking-wider font-semibold">Calcio</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Extracción de Pulpa -->
+        <section id="sec-obtencion" class="content-section space-y-8 hidden">
+            <div class="text-center max-w-3xl mx-auto space-y-3">
+                <h2 class="font-serif text-3xl font-bold text-stone-900">Método Correcto de Extracción de la Pulpa</h2>
+                <p class="text-stone-600">
+                    Para utilizar la pulpa en remedios o recetas gastronómicas de forma segura, es vital retirar la piel exterior dura y las semillas internas (huesos).
+                </p>
+            </div>
+
+            <div class="bg-white rounded-2xl border border-amber-200 p-6 md:p-8 shadow-sm space-y-6">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="space-y-2">
+                        <div class="flex items-center gap-3">
+                            <span class="w-8 h-8 rounded-full bg-tejocote-600 text-white font-bold flex items-center justify-center text-sm">1</span>
+                            <h4 class="font-bold text-stone-900">Escaldado Breve</h4>
+                        </div>
+                        <p class="text-stone-600 text-sm pl-11">
+                            Lava los tejocotes enteros. Hierve agua e sumérgelos durante 3 a 5 minutos hasta que la piel comience a agrietarse. Retira y pasa por agua fría.
+                        </p>
+                    </div>
+
+                    <div class="space-y-2">
+                        <div class="flex items-center gap-3">
+                            <span class="w-8 h-8 rounded-full bg-tejocote-600 text-white font-bold flex items-center justify-center text-sm">2</span>
+                            <h4 class="font-bold text-stone-900">Pelado y Deshuesado</h4>
+                        </div>
+                        <p class="text-stone-600 text-sm pl-11">
+                            Retira la piel delgada deslizándola con los dedos. Corta longitudinalmente el fruto y retira el centro con los huesos y fibras duras.
+                        </p>
+                    </div>
+
+                    <div class="space-y-2">
+                        <div class="flex items-center gap-3">
+                            <span class="w-8 h-8 rounded-full bg-tejocote-600 text-white font-bold flex items-center justify-center text-sm">3</span>
+                            <h4 class="font-bold text-stone-900">Triturado / Molienda</h4>
+                        </div>
+                        <p class="text-stone-600 text-sm pl-11">
+                            Pasa los trozos limpios de fruta por un molino de alimentos, prensador o licuadora con el mínimo de agua posible hasta obtener un puré suave y homogeneizado.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="p-4 bg-red-50 border border-red-200 rounded-xl text-xs text-red-900 flex items-start gap-3">
+                    <i class="fa-solid fa-triangle-exclamation text-red-600 text-base mt-0.5"></i>
+                    <div>
+                        <strong>Advertencia de Seguridad:</strong> Las semillas (huesos) de las especies del género <em>Crataegus</em> contienen trazas de glucósidos cianogénicos. Es indispensable separar completamente la pulpa de los huesos antes de procesar o consumir.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Uso Medicinal de la Pulpa -->
+        <section id="sec-medicina" class="content-section space-y-8 hidden">
+            <div class="text-center max-w-3xl mx-auto space-y-3">
+                <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-red-100 text-terracota-600 text-xs font-semibold">
+                    <i class="fa-solid fa-kit-medical"></i> Farmacopea Tradicional
+                </div>
+                <h2 class="font-serif text-3xl font-bold text-stone-900">Fórmulas Medicinales a Base de Pulpa</h2>
+                <p class="text-stone-600">
+                    Remedios caseros elaborados con pulpa pura para el alivio sintomático del resfriado, irritación de garganta y malestar digestivo suave.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Remedio 1 -->
+                <div class="bg-white rounded-2xl border border-stone-200 p-6 shadow-sm space-y-4 hover:border-amber-300 transition-colors">
+                    <div class="flex justify-between items-start border-b border-stone-100 pb-3">
+                        <div>
+                            <span class="text-xs font-bold uppercase text-tejocote-600 tracking-wider">Afecciones Respiratorias</span>
+                            <h3 class="font-serif font-bold text-xl text-stone-900">Jarabe Pectoral Demulcente</h3>
+                        </div>
+                        <span class="p-2 rounded-lg bg-amber-50 text-tejocote-700"><i class="fa-solid fa-spoon text-lg"></i></span>
+                    </div>
+                    <p class="text-stone-600 text-sm">
+                        La pectina de la pulpa recubre la mucosa irritada de la garganta, reduciendo el reflejo de la tos seca y facilitando la expectoración.
+                    </p>
+                    <div class="bg-amber-50/50 p-4 rounded-xl text-sm space-y-2 border border-amber-100">
+                        <h4 class="font-bold text-stone-800">Fórmula Exacta:</h4>
+                        <ul class="list-disc list-inside text-stone-700 space-y-1 text-xs sm:text-sm">
+                            <li><strong>250g</strong> de pulpa pura de tejocote (sin piel ni semilla)</li>
+                            <li><strong>150g</strong> de miel de abeja pura organica</li>
+                            <li><strong>50ml</strong> de infusión concentrada de tomillo o gordolobo</li>
+                            <li><strong>10ml</strong> de jugo de limón fresco</li>
+                        </ul>
+                    </div>
+                    <div class="text-xs text-stone-500 space-y-1">
+                        <p><strong>Preparación:</strong> Cocina la pulpa con la infusión a fuego muy bajo por 10 min. Retira del fuego, entibia e incorpora la miel y el limón. Vierte en frasco esterilizado.</p>
+                        <p><strong>Modo de uso:</strong> 1 cucharada (15ml) cada 8 horas durante 3-5 días.</p>
+                    </div>
+                </div>
+
+                <!-- Remedio 2 -->
+                <div class="bg-white rounded-2xl border border-stone-200 p-6 shadow-sm space-y-4 hover:border-amber-300 transition-colors">
+                    <div class="flex justify-between items-start border-b border-stone-100 pb-3">
+                        <div>
+                            <span class="text-xs font-bold uppercase text-botanical-700 tracking-wider">Digestión & Estómago</span>
+                            <h3 class="font-serif font-bold text-xl text-stone-900">Compota Péctica Confort Digesive</h3>
+                        </div>
+                        <span class="p-2 rounded-lg bg-emerald-50 text-botanical-700"><i class="fa-solid fa-mug-hot text-lg"></i></span>
+                    </div>
+                    <p class="text-stone-600 text-sm">
+                        Indicada para asentar el estómago tras episodios de indigestión o diarrea leve, gracias al poder astringente y emoliente de la fibra del fruto.
+                    </p>
+                    <div class="bg-emerald-50/40 p-4 rounded-xl text-sm space-y-2 border border-emerald-100">
+                        <h4 class="font-bold text-stone-800">Fórmula Exacta:</h4>
+                        <ul class="list-disc list-inside text-stone-700 space-y-1 text-xs sm:text-sm">
+                            <li><strong>300g</strong> de pulpa de tejocote molida</li>
+                            <li><strong>200ml</strong> de agua pura</li>
+                            <li><strong>1 varita (3g)</strong> de canela entera</li>
+                            <li><strong>1 pisca (0.5g)</strong> de anís estrellado en polvo</li>
+                        </ul>
+                    </div>
+                    <div class="text-xs text-stone-500 space-y-1">
+                        <p><strong>Preparación:</strong> Hierve la pulpa con el agua y especias a fuego lento por 15 minutos hasta lograr una consistencia cremosa suave. Consume tibia.</p>
+                        <p><strong>Modo de uso:</strong> Servir 2 a 3 cucharadas soperas como colación estomacal suave.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="p-4 bg-amber-100/60 border border-amber-300 rounded-xl text-xs text-amber-900 flex items-center gap-3">
+                <i class="fa-solid fa-user-doctor text-amber-700 text-lg"></i>
+                <span><strong>Aviso Médico:</strong> Estos remedios tradicionales basados en pulpa son paliativos complementarios y no sustituyen la atención ni prescripción médica profesional.</span>
+            </div>
+        </section>
+
+        <!-- Section 3: Recetario & Calculadora -->
+        <section id="sec-recetario" class="content-section space-y-8">
+            <div class="text-center max-w-3xl mx-auto space-y-3">
+                <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-tejocote-100 text-tejocote-800 text-xs font-semibold">
+                    <i class="fa-solid fa-kitchen-set"></i> Gastronomía Tradicional
+                </div>
+                <h2 class="font-serif text-3xl font-bold text-stone-900">Recetario Exclusivo de Pulpa</h2>
+                <p class="text-stone-600">
+                    Aprovecha el poder gelificante y el aroma agridulce de la pulpa limpia de tejocote. Selecciona la cantidad base de pulpa y la calculadora recalculará todos los ingredientes en tiempo real.
+                </p>
+            </div>
+
+            <!-- Calculadora de Porciones Interactive Control -->
+            <div class="bg-gradient-to-r from-tejocote-800 to-terracota-600 rounded-3xl p-6 sm:p-8 text-white shadow-xl space-y-6">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                    <div>
+                        <h3 class="font-serif text-2xl font-bold flex items-center gap-2">
+                            <i class="fa-solid fa-calculator text-tejocote-200"></i> Escalador de Proporciones
+                        </h3>
+                        <p class="text-amber-100 text-sm mt-1">
+                            Ajusta la cantidad de pulpa de tejocote disponible para adaptar las 4 recetas instantáneamente.
+                        </p>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-md p-2 rounded-2xl border border-white/20 flex items-center gap-3">
+                        <label for="pulp-input" class="text-xs font-semibold uppercase tracking-wider text-amber-200 pl-2">Pulpa Base:</label>
+                        <div class="relative flex items-center">
+                            <input type="number" id="pulp-input" value="500" min="100" max="10000" step="50"
+                                class="w-28 px-3 py-1.5 rounded-xl text-stone-900 font-bold text-lg text-center bg-white focus:outline-none focus:ring-2 focus:ring-tejocote-300">
+                            <span class="absolute right-3 text-stone-500 font-bold text-sm">g</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap gap-2 pt-2 border-t border-white/10 text-xs">
+                    <span class="text-amber-200 self-center font-medium">Accesos rápidos:</span>
+                    <button onclick="setPulpValue(250)" class="px-3 py-1 rounded-lg bg-white/10 hover:bg-white/20 border border-white/20 transition-all">250 g</button>
+                    <button onclick="setPulpValue(500)" class="px-3 py-1 rounded-lg bg-white/20 border border-white/30 font-bold transition-all">500 g</button>
+                    <button onclick="setPulpValue(1000)" class="px-3 py-1 rounded-lg bg-white/10 hover:bg-white/20 border border-white/20 transition-all">1 kg (1000g)</button>
+                    <button onclick="setPulpValue(2000)" class="px-3 py-1 rounded-lg bg-white/10 hover:bg-white/20 border border-white/20 transition-all">2 kg (2000g)</button>
+                </div>
+            </div>
+
+            <!-- Recipe Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+                <!-- Receta 1: Ate / Dulce de Pulpa -->
+                <div class="bg-white rounded-2xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                    <div class="p-6 space-y-4">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <span class="text-xs font-bold uppercase text-tejocote-600 tracking-wider">Tradición Morelense / Poblana</span>
+                                <h3 class="font-serif font-bold text-2xl text-stone-900">Ate Artesanal de Pulpa</h3>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-amber-100 text-tejocote-800 text-xs font-bold">Postre / Conserva</span>
+                        </div>
+                        <p class="text-stone-600 text-sm">
+                            El dulce firmemente cuajado gracias a la pectina natural propia de la fruta. No requiere geles ni pectina añadida.
+                        </p>
+
+                        <!-- Ingredientes Calculados -->
+                        <div class="bg-stone-50 p-4 rounded-xl space-y-2 border border-stone-100">
+                            <h4 class="font-bold text-xs uppercase tracking-wider text-stone-500">Ingredientes Escalados:</h4>
+                            <ul class="space-y-1.5 text-sm">
+                                <li class="flex justify-between border-b border-stone-200/60 pb-1">
+                                    <span class="text-stone-700">Pulpa pura de tejocote</span>
+                                    <span class="font-bold text-tejocote-700" id="rec1-pulp">500 g</span>
+                                </li>
+                                <li class="flex justify-between border-b border-stone-200/60 pb-1">
+                                    <span class="text-stone-700">Azúcar refinada o estándar (80%)</span>
+                                    <span class="font-bold text-tejocote-700" id="rec1-sugar">400 g</span>
+                                </li>
+                                <li class="flex justify-between">
+                                    <span class="text-stone-700">Jugo de limón fresco</span>
+                                    <span class="font-bold text-tejocote-700" id="rec1-lemon">15 ml (1 cda)</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Paso a paso -->
+                        <div class="space-y-2 text-xs text-stone-600">
+                            <h4 class="font-bold text-stone-800 text-sm">Procedimiento:</h4>
+                            <ol class="list-decimal list-inside space-y-1.5">
+                                <li>Coloca la pulpa molida y el azúcar en un cazo de cobre o fondo grueso.</li>
+                                <li>Cocina a fuego medio-bajo moviendo constantemente con cuchara de madera.</li>
+                                <li>Agrega el jugo de limón al soltar el primer hervor.</li>
+                                <li>Continúa cociendo por 30-40 min hasta que la mezcla espese y se vea claramente el fondo del cazo al pasar la cuchara.</li>
+                                <li>Vierte en un molde engrasado y deja enfriar 12 horas hasta firmar.</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Receta 2: Mermelada con Canela -->
+                <div class="bg-white rounded-2xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                    <div class="p-6 space-y-4">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <span class="text-xs font-bold uppercase text-terracota-500 tracking-wider">Untable Especia</span>
+                                <h3 class="font-serif font-bold text-2xl text-stone-900">Mermelada de Pulpa y Canela</h3>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-amber-100 text-tejocote-800 text-xs font-bold">Desayuno</span>
+                        </div>
+                        <p class="text-stone-600 text-sm">
+                            Mermelada suave, brillante y untable con toque de canela. Ideal para acompañar quesos frescos, panes o galletas.
+                        </p>
+
+                        <!-- Ingredientes Calculados -->
+                        <div class="bg-stone-50 p-4 rounded-xl space-y-2 border border-stone-100">
+                            <h4 class="font-bold text-xs uppercase tracking-wider text-stone-500">Ingredientes Escalados:</h4>
+                            <ul class="space-y-1.5 text-sm">
+                                <li class="flex justify-between border-b border-stone-200/60 pb-1">
+                                    <span class="text-stone-700">Pulpa pura de tejocote</span>
+                                    <span class="font-bold text-tejocote-700" id="rec2-pulp">500 g</span>
+                                </li>
+                                <li class="flex justify-between border-b border-stone-200/60 pb-1">
+                                    <span class="text-stone-700">Azúcar o Miel (60%)</span>
+                                    <span class="font-bold text-tejocote-700" id="rec2-sugar">300 g</span>
+                                </li>
+                                <li class="flex justify-between border-b border-stone-200/60 pb-1">
+                                    <span class="text-stone-700">Agua limpia</span>
+                                    <span class="font-bold text-tejocote-700" id="rec2-water">150 ml</span>
+                                </li>
+                                <li class="flex justify-between">
+                                    <span class="text-stone-700">Canela molida fina</span>
+                                    <span class="font-bold text-tejocote-700" id="rec2-cinnamon">2.5 g (1/2 cdita)</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Paso a paso -->
+                        <div class="space-y-2 text-xs text-stone-600">
+                            <h4 class="font-bold text-stone-800 text-sm">Procedimiento:</h4>
+                            <ol class="list-decimal list-inside space-y-1.5">
+                                <li>Mezcla la pulpa con el agua y el azúcar en una cacerola.</li>
+                                <li>Lleva a hervor suave a fuego medio, removiendo para disolver los cristales de azúcar.</li>
+                                <li>Añade la canela molida e integra perfectamente.</li>
+                                <li>Mantén en hervor bajo durante 20 minutos hasta lograr consistencia de mermelada rica.</li>
+                                <li>Envasa caliente en frascos de vidrio esterilizados.</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Receta 3: Jarabe / Licor Artesanal -->
+                <div class="bg-white rounded-2xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                    <div class="p-6 space-y-4">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <span class="text-xs font-bold uppercase text-botanical-700 tracking-wider">Bebida / Licorería</span>
+                                <h3 class="font-serif font-bold text-2xl text-stone-900">Jarabe Sweet Pulpero</h3>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-amber-100 text-tejocote-800 text-xs font-bold">Mixología / Jarabe</span>
+                        </div>
+                        <p class="text-stone-600 text-sm">
+                            Jarabe concentrado denso dulce para endulzar infusiones, aguas frescas tradicionales o bases de cócteles invernales.
+                        </p>
+
+                        <!-- Ingredientes Calculados -->
+                        <div class="bg-stone-50 p-4 rounded-xl space-y-2 border border-stone-100">
+                            <h4 class="font-bold text-xs uppercase tracking-wider text-stone-500">Ingredientes Escalados:</h4>
+                            <ul class="space-y-1.5 text-sm">
+                                <li class="flex justify-between border-b border-stone-200/60 pb-1">
+                                    <span class="text-stone-700">Pulpa pura liquida de tejocote</span>
+                                    <span class="font-bold text-tejocote-700" id="rec3-pulp">500 g</span>
+                                </li>
+                                <li class="flex justify-between border-b border-stone-200/60 pb-1">
+                                    <span class="text-stone-700">Piloncillo rallado o Azúcar Morena</span>
+                                    <span class="font-bold text-tejocote-700" id="rec3-piloncillo">350 g</span>
+                                </li>
+                                <li class="flex justify-between border-b border-stone-200/60 pb-1">
+                                    <span class="text-stone-700">Agua pura</span>
+                                    <span class="font-bold text-tejocote-700" id="rec3-water">300 ml</span>
+                                </li>
+                                <li class="flex justify-between">
+                                    <span class="text-stone-700">Clavo de olor entero</span>
+                                    <span class="font-bold text-tejocote-700" id="rec3-clove">2 piezas</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Paso a paso -->
+                        <div class="space-y-2 text-xs text-stone-600">
+                            <h4 class="font-bold text-stone-800 text-sm">Procedimiento:</h4>
+                            <ol class="list-decimal list-inside space-y-1.5">
+                                <li>Disuelve el piloncillo en el agua a fuego medio hasta crear un almíbar ligero.</li>
+                                <li>Añade la pulpa de tejocote colada y los clavos de olor.</li>
+                                <li>Reduce a fuego lento durante 25 minutos hasta reducir a un jarabe espeso doradito.</li>
+                                <li>Cuela en caliente y conserva en refrigeración.</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Receta 4: Puré Especiado para Postres -->
+                <div class="bg-white rounded-2xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                    <div class="p-6 space-y-4">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <span class="text-xs font-bold uppercase text-tejocote-700 tracking-wider">Repostería Base</span>
+                                <h3 class="font-serif font-bold text-2xl text-stone-900">Puré Especiado de Tejocote</h3>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-amber-100 text-tejocote-800 text-xs font-bold">Relleno / Base</span>
+                        </div>
+                        <p class="text-stone-600 text-sm">
+                            Base gastronómica versátil para rellenar empanadas, tartas, acompañar carnes de cerdo o pavos navideños.
+                        </p>
+
+                        <!-- Ingredientes Calculados -->
+                        <div class="bg-stone-50 p-4 rounded-xl space-y-2 border border-stone-100">
+                            <h4 class="font-bold text-xs uppercase tracking-wider text-stone-500">Ingredientes Escalados:</h4>
+                            <ul class="space-y-1.5 text-sm">
+                                <li class="flex justify-between border-b border-stone-200/60 pb-1">
+                                    <span class="text-stone-700">Pulpa pura de tejocote</span>
+                                    <span class="font-bold text-tejocote-700" id="rec4-pulp">500 g</span>
+                                </li>
+                                <li class="flex justify-between border-b border-stone-200/60 pb-1">
+                                    <span class="text-stone-700">Mantequilla sin sal</span>
+                                    <span class="font-bold text-tejocote-700" id="rec4-butter">30 g</span>
+                                </li>
+                                <li class="flex justify-between border-b border-stone-200/60 pb-1">
+                                    <span class="text-stone-700">Azúcar moscabado</span>
+                                    <span class="font-bold text-tejocote-700" id="rec4-sugar">125 g</span>
+                                </li>
+                                <li class="flex justify-between">
+                                    <span class="text-stone-700">Nuez moscada y jengibre</span>
+                                    <span class="font-bold text-tejocote-700" id="rec4-spices">1 pisca c/u</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Paso a paso -->
+                        <div class="space-y-2 text-xs text-stone-600">
+                            <h4 class="font-bold text-stone-800 text-sm">Procedimiento:</h4>
+                            <ol class="list-decimal list-inside space-y-1.5">
+                                <li>Derrite la mantequilla en una sartén antiadherente a fuego bajo.</li>
+                                <li>Agrega la pulpa y el azúcar moscabado, integrando suavemente.</li>
+                                <li>Sazona con la nuez moscada y el jengibre molido.</li>
+                                <li>Saltea suavemente por 10 minutos hasta que tome un color caramelo aterciopelado.</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-stone-900 text-stone-400 py-12 border-t border-stone-800 mt-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
+            <div class="flex justify-center items-center gap-2 text-tejocote-500 font-serif font-bold text-xl">
+                <i class="fa-solid fa-leaf"></i>
+                <span>Tejocote: Crataegus mexicana</span>
+            </div>
+            <p class="text-xs text-stone-500 max-w-xl mx-auto">
+                Guía botánica, medicinal y gastronómica orientada al uso seguro de la pulpa de tejocote. Elaborado para la divulgación del patrimonio frutal tradicional.
+            </p>
+            <div class="text-xs text-stone-600 pt-4 border-t border-stone-800">
+                &copy; Recetario Botánico de la Pulpa de Tejocote.
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript para interactividad y cálculos -->
+    <script>
+        // Función para cambiar pestañas de contenido
+        function switchTab(tabId) {
+            // Ocultar todas las secciones
+            document.querySelectorAll('.content-section').forEach(sec => {
+                sec.classList.add('hidden');
+            });
+
+            // Mostrar la sección seleccionada
+            const activeSec = document.getElementById('sec-' + tabId);
+            if (activeSec) {
+                activeSec.classList.remove('hidden');
+            }
+
+            // Actualizar estilo de botones
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('border-tejocote-600', 'text-tejocote-800');
+                btn.classList.add('border-transparent', 'text-stone-500');
+            });
+
+            const activeBtn = document.getElementById('tab-' + tabId);
+            if (activeBtn) {
+                activeBtn.classList.remove('border-transparent', 'text-stone-500');
+                activeBtn.classList.add('border-tejocote-600', 'text-tejocote-800');
+            }
+        }
+
+        // Lógica de escalado de la Calculadora de Pulpa
+        const pulpInput = document.getElementById('pulp-input');
+
+        function setPulpValue(val) {
+            pulpInput.value = val;
+            calculateRecipes();
+        }
+
+        function calculateRecipes() {
+            let pulp = parseFloat(pulpInput.value);
+
+            if (isNaN(pulp) || pulp <= 0) {
+                pulp = 500; // Valor por defecto si hay error de entrada
+            }
+
+            // Receta 1: Ate de Pulpa
+            // Base 500g: 400g azúcar (80%), 15ml limón
+            document.getElementById('rec1-pulp').innerText = `${formatWeight(pulp)}`;
+            document.getElementById('rec1-sugar').innerText = `${formatWeight(pulp * 0.8)}`;
+            document.getElementById('rec1-lemon').innerText = `${Math.round((pulp / 500) * 15)} ml (${(pulp / 500).toFixed(1)} cda)`;
+
+            // Receta 2: Mermelada con Canela
+            // Base 500g: 300g azúcar (60%), 150ml agua (30%), 2.5g canela
+            document.getElementById('rec2-pulp').innerText = `${formatWeight(pulp)}`;
+            document.getElementById('rec2-sugar').innerText = `${formatWeight(pulp * 0.6)}`;
+            document.getElementById('rec2-water').innerText = `${Math.round(pulp * 0.3)} ml`;
+            document.getElementById('rec2-cinnamon').innerText = `${(pulp * 0.005).toFixed(1)} g`;
+
+            // Receta 3: Jarabe Sweet Pulpero
+            // Base 500g: 350g piloncillo (70%), 300ml agua (60%), 2 clavos
+            document.getElementById('rec3-pulp').innerText = `${formatWeight(pulp)}`;
+            document.getElementById('rec3-piloncillo').innerText = `${formatWeight(pulp * 0.7)}`;
+            document.getElementById('rec3-water').innerText = `${Math.round(pulp * 0.6)} ml`;
+            document.getElementById('rec3-clove').innerText = `${Math.max(1, Math.round((pulp / 500) * 2))} piezas`;
+
+            // Receta 4: Puré Especiado
+            // Base 500g: 30g mantequilla (6%), 125g azúcar moscabado (25%)
+            document.getElementById('rec4-pulp').innerText = `${formatWeight(pulp)}`;
+            document.getElementById('rec4-butter').innerText = `${formatWeight(pulp * 0.06)}`;
+            document.getElementById('rec4-sugar').innerText = `${formatWeight(pulp * 0.25)}`;
+            document.getElementById('rec4-spices').innerText = `${(pulp / 500).toFixed(1)} pisca(s) c/u`;
+        }
+
+        // Formateador de gramos / kilogramos
+        function formatWeight(grams) {
+            grams = Math.round(grams);
+            if (grams >= 1000) {
+                return `${(grams / 1000).toFixed(2).replace(/\.00$/, '')} kg (${grams} g)`;
+            }
+            return `${grams} g`;
+        }
+
+        // Event Listeners
+        pulpInput.addEventListener('input', calculateRecipes);
+
+        // Inicialización al cargar la ventana
+        window.onload = function() {
+            calculateRecipes();
+        };
+    </script>
+</body>
+</html>
+```
